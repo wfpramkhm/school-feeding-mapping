@@ -10,7 +10,7 @@ An interactive map of the schools in Cambodia's School Feeding Programme (WFP an
 - see **how many students were reached**: a schoolyard of boy and girl figures for the chosen year, and a boys-and-girls chart for every year;
 - switch the interface between **English and Khmer** (ខ្មែរ).
 
-Live site, once published: https://vannareth-cmd.github.io/school-feeding-map/
+Live site, once published: https://wfpramkhm.github.io/school-feeding-mapping/
 
 ## Publish on GitHub Pages (once, about 5 minutes)
 
